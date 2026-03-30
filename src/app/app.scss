@@ -1,0 +1,43 @@
+.categories {
+  margin-bottom: 20px;
+}
+
+.category-btn {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.sorting {
+  margin-bottom: 20px;
+}
+
+.sort-btn {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.product-card {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.product-img {
+  width: 100%;
+}
+
+.product-name {
+  font-weight: bold;
+}
+
+.product-price {
+  color: green;
+}
